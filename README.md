@@ -2,6 +2,22 @@
 
 This project analyzes drug side effects and medical conditions using data from drugs.com. The analysis includes data cleaning, preprocessing, exploratory data analysis, and co-occurrence analysis of side effects.
 
+## Overview
+
+This project provides a comprehensive analysis of drug side effects and their relationships with medical conditions. By examining a dataset from drugs.com, we identify patterns in side effect occurrences, common medical conditions, and relationships between different side effects. The analysis helps to understand which drugs are associated with specific side effects and medical conditions, providing valuable insights for healthcare professionals and patients.
+
+## Key Findings
+
+Based on the analysis of the drug side effects dataset, we found:
+
+- **Top Medical Conditions**: The most common medical conditions treated by drugs in the dataset
+- **Frequent Side Effects**: The most commonly reported side effects across different drugs
+- **Drug Class Distribution**: The prevalence of different drug classes in treating various conditions
+- **Side Effect Co-occurrence**: Pairs of side effects that commonly occur together, suggesting potential relationships
+- **Drug Ratings**: Distribution of user ratings for different drugs and conditions
+
+These findings provide insights into drug safety profiles and can help inform healthcare decisions.
+
 ## Dataset
 
 The project uses a dataset of drug information from drugs.com, specifically focusing on side effects and medical conditions. The dataset includes:
@@ -93,31 +109,46 @@ See `docs/usage.md` for detailed usage instructions.
 
 ### Data Preprocessing
 
-- Handle missing values in text and numerical columns
-- Convert data types appropriately
-- Remove unnecessary columns
-- Extract and process categorical features
+The data preprocessing phase involves several steps to clean and prepare the raw dataset:
+
+- **Loading Data**: The dataset is loaded from a CSV file using pandas with `low_memory=False` to handle large files
+- **Column Removal**: Unnecessary columns like `brand_names` are removed from the dataset
+- **Duplicate Detection**: Check for and identify duplicate rows in the dataset
+- **Data Type Conversion**: Numeric columns such as `rating` and `no_of_reviews` are converted to appropriate numeric types
+- **Activity Processing**: The `activity` column is processed by removing whitespace and converting percentages to decimal values
+- **Missing Value Handling**: Different strategies are applied for different column types:
+  - Binary columns (e.g., `alcohol`) are filled with 0 or 1
+  - Text columns (e.g., `side_effects`, `related_drugs`) are filled with "Unknown"
+  - Numeric columns are filled with 0
+  - Categorical columns are filled with "Unknown"
 
 ### Feature Engineering
 
-- Apply label encoding to categorical variables
-- Scale numerical features for machine learning
-- Extract boolean features from text data
-- Create co-occurrence matrices for side effects
+Feature engineering transforms the cleaned data into formats suitable for analysis:
 
-### Modeling
+- **Boolean Feature Extraction**: Binary features are created to indicate the presence of side effects and related drugs
+- **Label Encoding**: Categorical variables such as `csa`, `rx_otc`, `generic_name`, `medical_condition`, `pregnancy_category`, and `side_effects` are encoded using sklearn's LabelEncoder
+- **Feature Scaling**: Numerical features are standardized using sklearn's StandardScaler to ensure consistent scales
+- **Side Effect Pairing**: Pairs of side effects that commonly occur together are extracted by parsing the side effects text and creating combinations
 
-- Frequency analysis of medical conditions
-- Side effect occurrence analysis
-- Drug class distribution analysis
-- Side effect co-occurrence analysis
+### Analysis
+
+The analysis phase applies various techniques to extract insights from the processed data:
+
+- **Frequency Analysis**: Count-based analysis of medical conditions, side effects, and drug classes to identify the most common occurrences
+- **Distribution Analysis**: Examination of how drugs, conditions, and side effects are distributed across the dataset
+- **Co-occurrence Analysis**: Identification of side effect pairs that frequently appear together, suggesting potential relationships
+- **Correlation Analysis**: Statistical analysis of relationships between different features using correlation matrices
+- **Visualization**: Creation of charts and graphs to illustrate key findings
 
 ### Evaluation
 
-- Frequency counts
-- Distribution analysis
-- Co-occurrence patterns
-- Correlation analysis
+The evaluation phase measures the results and insights generated from the analysis:
+
+- **Quantitative Metrics**: Frequency counts and distribution statistics
+- **Pattern Recognition**: Identification of co-occurrence patterns in side effects
+- **Visual Assessment**: Review of generated plots and charts for meaningful insights
+- **Result Validation**: Verification of findings through multiple analytical approaches
 
 ## Results
 
@@ -132,15 +163,24 @@ The analysis produces several key outputs:
 
 Performance metrics and visualizations are saved to `reports/figures/`.
 
+### Key Insights
+
+- Identification of the most common medical conditions treated by drugs
+- Analysis of frequently reported side effects
+- Understanding of drug class distributions
+- Discovery of side effect co-occurrence patterns
+- Correlation analysis between different drug features
+
 ## Requirements
 
-- Python 3.7+
+- Python 3.8+
 - Jupyter Notebook/Lab
-- pandas
-- numpy
-- scikit-learn
-- matplotlib
-- openpyxl
+- pandas >= 1.3.0
+- numpy >= 1.21.0
+- matplotlib >= 3.4.0
+- seaborn >= 0.11.0
+- scikit-learn >= 1.0.0
+- openpyxl >= 3.0.0
 
 Install all dependencies with:
 
@@ -161,8 +201,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-Please read `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` for details on our code of conduct and the process for submitting pull requests.
 
 ## Contact
 
