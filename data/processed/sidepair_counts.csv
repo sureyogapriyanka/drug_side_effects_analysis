@@ -1,0 +1,523 @@
+side_a,side_b,count
+difficulty breathing,hives,421
+difficulty breathing,little or no urination,20
+hives,little or no urination,84
+difficult breathing,hives,1051
+a seizure,"nausea, vomiting",4
+a seizure,or headache .,3
+hives,itching,272
+hives,"red, swollen, blistered, or peeling skin with or without fever",266
+hives,tightness in the chest or throat,266
+hives,"trouble breathing, swallowing, or talking",266
+hives,unusual hoarseness,266
+hives,wheezing,266
+itching,"red, swollen, blistered, or peeling skin with or without fever",266
+itching,tightness in the chest or throat,266
+itching,"trouble breathing, swallowing, or talking",266
+itching,unusual hoarseness,266
+itching,wheezing,266
+"red, swollen, blistered, or peeling skin with or without fever",tightness in the chest or throat,266
+"red, swollen, blistered, or peeling skin with or without fever","trouble breathing, swallowing, or talking",266
+"red, swollen, blistered, or peeling skin with or without fever",unusual hoarseness,266
+"red, swollen, blistered, or peeling skin with or without fever",wheezing,266
+tightness in the chest or throat,"trouble breathing, swallowing, or talking",266
+tightness in the chest or throat,unusual hoarseness,266
+tightness in the chest or throat,wheezing,266
+"trouble breathing, swallowing, or talking",unusual hoarseness,266
+"trouble breathing, swallowing, or talking",wheezing,266
+unusual hoarseness,wheezing,266
+difficult breathing,weight gain,22
+hives,weight gain,30
+"a light-headed feeling, like you might pass out","difficult breathing, feeling light-headed",8
+"a light-headed feeling, like you might pass out",shortness of breath,13
+"difficult breathing, feeling light-headed",shortness of breath,8
+hives,red or irritated eyes,63
+itching,red or irritated eyes,63
+red or irritated eyes,"red, swollen, blistered, or peeling skin with or without fever",63
+red or irritated eyes,tightness in the chest or throat,63
+red or irritated eyes,"trouble breathing, swallowing, or talking",63
+red or irritated eyes,unusual hoarseness,63
+red or irritated eyes,wheezing,63
+difficult breathing,headache,122
+headache,hives,165
+headache,jaundice (yellowing of the skin or eyes),13
+difficulty breathing,or headache .,26
+hives,or headache .,41
+"difficult breathing, feeling light-headed",dizziness,5
+difficult breathing,jaundice (yellowing of the skin or eyes),31
+hives,jaundice (yellowing of the skin or eyes),49
+hives,shortness of breath,36
+itching,shortness of breath,14
+"red, swollen, blistered, or peeling skin with or without fever",shortness of breath,14
+shortness of breath,tightness in the chest or throat,14
+shortness of breath,"trouble breathing, swallowing, or talking",14
+shortness of breath,unusual hoarseness,14
+shortness of breath,wheezing,14
+difficult breathing,seizure (convulsions),42
+hives,seizure (convulsions),57
+a seizure (convulsions),difficult breathing,35
+a seizure (convulsions),dizziness,7
+a seizure (convulsions),headache,10
+a seizure (convulsions),hives,60
+difficult breathing,dizziness,46
+dizziness,headache,20
+dizziness,hives,76
+a seizure (convulsions),"headache , dizziness",12
+a seizure (convulsions),sleep problems ( insomnia ),3
+difficult breathing,"headache , dizziness",34
+difficult breathing,sleep problems ( insomnia ),43
+"headache , dizziness",hives,48
+"headache , dizziness",sleep problems ( insomnia ),4
+hives,sleep problems ( insomnia ),55
+"a light-headed feeling, like you might pass out",a seizure,28
+"a light-headed feeling, like you might pass out",difficult breathing,138
+"a light-headed feeling, like you might pass out",dry mouth,20
+"a light-headed feeling, like you might pass out",hives,204
+"a light-headed feeling, like you might pass out",or sleep problems ( insomnia ).,15
+"a light-headed feeling, like you might pass out",painful or difficult urination,32
+a seizure,difficult breathing,70
+a seizure,dry mouth,1
+a seizure,hives,86
+a seizure,or sleep problems ( insomnia ).,8
+a seizure,painful or difficult urination,13
+difficult breathing,dry mouth,46
+difficult breathing,or sleep problems ( insomnia ).,42
+difficult breathing,painful or difficult urination,74
+dry mouth,hives,45
+dry mouth,or sleep problems ( insomnia ).,2
+dry mouth,painful or difficult urination,23
+hives,or sleep problems ( insomnia ).,70
+hives,painful or difficult urination,86
+or sleep problems ( insomnia ).,painful or difficult urination,1
+dizziness,painful or difficult urination,9
+a seizure (convulsions),difficulty breathing,27
+a seizure (convulsions),or sleep problems ( insomnia ).,7
+difficulty breathing,"headache , dizziness",14
+difficulty breathing,or sleep problems ( insomnia ).,30
+"headache , dizziness",or sleep problems ( insomnia ).,7
+blurred vision,rash,7
+difficulty breathing,fever,10
+fever,hives,41
+a seizure (convulsions),pain or burning when you urinate,6
+difficult breathing,pain or burning when you urinate,22
+"headache , dizziness",pain or burning when you urinate,8
+hives,pain or burning when you urinate,37
+back pain,difficulty breathing,18
+back pain,hives,41
+back pain,sleep problems ( insomnia ),1
+difficulty breathing,sleep problems ( insomnia ),17
+back pain,difficult breathing,24
+nausea,or sleep problems ( insomnia ).,6
+"a light-headed feeling, like you might pass out",seizure (convulsions),33
+painful or difficult urination,seizure (convulsions),14
+fever,sleep problems ( insomnia ),1
+difficult breathing,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",33
+hives,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",36
+difficult breathing,or headache .,15
+or headache .,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",2
+a seizure (convulsions),"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",3
+a seizure (convulsions),rash,3
+a seizure (convulsions),"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",2
+"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",rash,25
+"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).","trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",32
+rash,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",27
+"headache , dizziness","trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",5
+or sleep problems ( insomnia ).,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",10
+headache,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",8
+headache,rash,28
+headache,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",13
+difficult breathing,fever,29
+difficult breathing,nausea,30
+fever,"headache , dizziness",3
+fever,nausea,4
+"headache , dizziness",nausea,3
+hives,nausea,33
+difficulty breathing,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",8
+difficulty breathing,rash,21
+difficulty breathing,headache,53
+difficulty breathing,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",6
+headache,or sleep problems ( insomnia ).,7
+difficult breathing,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",14
+difficult breathing,rash,25
+hives,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",20
+hives,rash,41
+headache,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",6
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor","or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",4
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",rash,4
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor","trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",4
+a seizure,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",2
+a seizure,rash,6
+a seizure,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",1
+dizziness,rash,8
+dizziness,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",6
+"nausea, vomiting","or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",2
+"nausea, vomiting","trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",2
+diarrhea,difficult breathing,28
+diarrhea,hives,49
+diarrhea,"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",2
+diarrhea,rash,7
+diarrhea,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",3
+"or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",sleep problems ( insomnia ),3
+rash,sleep problems ( insomnia ),7
+sleep problems ( insomnia ),"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",3
+difficulty breathing,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",5
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",hives,64
+difficult breathing,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",59
+difficult breathing,shortness of breath,26
+shortness of breath,"trouble speaking or swallowing, problems with balance or eye movement, weakness or prickly feeling",1
+dry mouth,headache,9
+"a light-headed feeling, like you might pass out",difficulty breathing,64
+"a light-headed feeling, like you might pass out",fever,5
+"a light-headed feeling, like you might pass out",little or no urination,24
+difficulty breathing,dry mouth,9
+difficulty breathing,painful or difficult urination,14
+dry mouth,fever,2
+dry mouth,little or no urination,7
+fever,little or no urination,3
+fever,painful or difficult urination,3
+little or no urination,painful or difficult urination,7
+constipation,difficulty breathing,32
+constipation,"dry mouth, nose, or throat",65
+constipation,hives,107
+difficulty breathing,"dry mouth, nose, or throat",28
+"dry mouth, nose, or throat",hives,123
+a seizure,"blurred vision, tunnel vision, eye pain , or seeing halos around lights",5
+a seizure,difficulty breathing,17
+a seizure,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",5
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",difficulty breathing,10
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights","high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",26
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",hives,58
+blurred vision,constipation,40
+blurred vision,difficult breathing,84
+blurred vision,"dry mouth, nose, or throat",59
+blurred vision,"easy bruising or bleeding, unusual weakness",21
+blurred vision,hives,95
+blurred vision,or feeling restless or excited (especially in children).,24
+blurred vision,"tremor, seizure (convulsions)",21
+constipation,difficult breathing,77
+constipation,"easy bruising or bleeding, unusual weakness",22
+constipation,or feeling restless or excited (especially in children).,19
+constipation,"tremor, seizure (convulsions)",25
+difficult breathing,"dry mouth, nose, or throat",93
+difficult breathing,"easy bruising or bleeding, unusual weakness",21
+difficult breathing,or feeling restless or excited (especially in children).,31
+difficult breathing,"tremor, seizure (convulsions)",30
+"dry mouth, nose, or throat","easy bruising or bleeding, unusual weakness",28
+"dry mouth, nose, or throat",or feeling restless or excited (especially in children).,30
+"dry mouth, nose, or throat","tremor, seizure (convulsions)",37
+"easy bruising or bleeding, unusual weakness",hives,51
+"easy bruising or bleeding, unusual weakness",or feeling restless or excited (especially in children).,21
+"easy bruising or bleeding, unusual weakness","tremor, seizure (convulsions)",47
+hives,or feeling restless or excited (especially in children).,55
+hives,"tremor, seizure (convulsions)",59
+or feeling restless or excited (especially in children).,"tremor, seizure (convulsions)",22
+a seizure,"dry mouth, nose, or throat",10
+"a light-headed feeling, like you might pass out",sleep problems ( insomnia ),7
+a seizure,sleep problems ( insomnia ),18
+painful or difficult urination,sleep problems ( insomnia ),2
+difficulty breathing,dizziness,29
+difficulty breathing,seizure (convulsions),19
+dizziness,seizure (convulsions),6
+"a light-headed feeling, like you might pass out","headache , dizziness",13
+"a light-headed feeling, like you might pass out",little or no urinating,17
+difficulty breathing,little or no urinating,63
+"headache , dizziness",little or no urinating,6
+hives,little or no urinating,99
+"a light-headed feeling, like you might pass out",dizziness,12
+"a light-headed feeling, like you might pass out",headache,38
+headache,painful or difficult urination,10
+headache,seizure (convulsions),19
+headache,nausea,9
+"a light-headed feeling, like you might pass out",pounding heartbeats or fluttering in your chest,34
+difficult breathing,pounding heartbeats or fluttering in your chest,45
+"a light-headed feeling, like you might pass out",diarrhea,7
+diarrhea,difficulty breathing,27
+difficulty breathing,nausea,10
+diarrhea,weight gain,4
+difficulty breathing,weight gain,8
+hives,pounding heartbeats or fluttering in your chest,47
+difficulty breathing,pain or burning when you urinate,18
+pain or burning when you urinate,sleep problems ( insomnia ),2
+dry mouth,pounding heartbeats or fluttering in your chest,6
+painful or difficult urination,pounding heartbeats or fluttering in your chest,6
+a seizure (convulsions),blurred vision,9
+blurred vision,difficulty breathing,15
+headache,sleep problems ( insomnia ),22
+back pain,jaundice (yellowing of the skin or eyes),7
+back pain,or sleep problems ( insomnia ).,3
+jaundice (yellowing of the skin or eyes),or sleep problems ( insomnia ).,3
+a seizure,blurred vision,12
+"a light-headed feeling, like you might pass out",a seizure (convulsions),13
+a seizure (convulsions),dry mouth,3
+difficult breathing,"nausea, vomiting",30
+hives,"nausea, vomiting",30
+blurred vision,jaundice (yellowing of the skin or eyes),5
+blurred vision,little or no urination,17
+difficult breathing,little or no urination,63
+jaundice (yellowing of the skin or eyes),little or no urination,11
+"a light-headed feeling, like you might pass out",blurred vision,34
+blurred vision,dry mouth,3
+blurred vision,pounding heartbeats or fluttering in your chest,10
+"a light-headed feeling, like you might pass out",constipation,20
+"a light-headed feeling, like you might pass out",jaundice (yellowing of the skin or eyes),25
+blurred vision,sleep problems ( insomnia ),8
+constipation,jaundice (yellowing of the skin or eyes),2
+constipation,sleep problems ( insomnia ),2
+jaundice (yellowing of the skin or eyes),sleep problems ( insomnia ),4
+blurred vision,"headache , dizziness",3
+diarrhea,or sleep problems ( insomnia ).,4
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",difficult breathing,48
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",painful or difficult urination,4
+"difficult breathing, feeling light-headed",or headache .,1
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",painful or difficult urination,3
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",little or no urination,5
+a seizure (convulsions),"blurred vision, tunnel vision, eye pain , or seeing halos around lights",3
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights","or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",2
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",headache,14
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",seizure (convulsions),3
+a seizure,"headache , dizziness",2
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights","headache , dizziness",1
+"headache , dizziness","or changes in the shape or location of body fat (especially in your arms, legs, face, neck, breasts, and waist).",1
+seizure (convulsions),sleep problems ( insomnia ),4
+"a light-headed feeling, like you might pass out","nausea, vomiting",10
+"a light-headed feeling, like you might pass out",weight gain,3
+a seizure (convulsions),"nausea, vomiting",4
+a seizure (convulsions),weight gain,3
+difficulty breathing,"nausea, vomiting",7
+"nausea, vomiting",or sleep problems ( insomnia ).,4
+"nausea, vomiting",weight gain,3
+or sleep problems ( insomnia ).,weight gain,2
+seizure (convulsions),weight gain,2
+sleep problems ( insomnia ),weight gain,2
+difficulty breathing,shortness of breath,5
+rash,shortness of breath,3
+a seizure,dizziness,8
+a seizure,nausea,6
+dizziness,nausea,6
+dizziness,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",2
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",nausea,1
+"a light-headed feeling, like you might pass out","blurred vision, tunnel vision, eye pain , or seeing halos around lights",14
+"a light-headed feeling, like you might pass out","high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",3
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",dry mouth,3
+dry mouth,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",1
+headache,"nausea, vomiting",11
+headache,weight gain,2
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor","nausea, vomiting",1
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",weight gain,2
+difficult breathing,little or no urinating,36
+little or no urinating,seizure (convulsions),5
+or sleep problems ( insomnia ).,seizure (convulsions),1
+a seizure,back pain,1
+a seizure,headache,23
+back pain,headache,9
+back pain,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",1
+nausea,rash,4
+diarrhea,little or no urination,7
+headache,little or no urination,16
+a seizure,jaundice (yellowing of the skin or eyes),6
+a seizure (convulsions),jaundice (yellowing of the skin or eyes),6
+jaundice (yellowing of the skin or eyes),rash,1
+little or no urination,rash,2
+a seizure (convulsions),little or no urination,12
+little or no urination,"nausea, vomiting",7
+dizziness,little or no urination,8
+dizziness,jaundice (yellowing of the skin or eyes),8
+jaundice (yellowing of the skin or eyes),seizure (convulsions),5
+a seizure (convulsions),fever,2
+fever,jaundice (yellowing of the skin or eyes),3
+constipation,fever,2
+blurred vision,pain or burning when you urinate,2
+"a light-headed feeling, like you might pass out",or headache .,11
+constipation,nausea,1
+"dry mouth, nose, or throat",little or no urinating,25
+"dry mouth, nose, or throat",painful or difficult urination,16
+little or no urinating,painful or difficult urination,2
+"a light-headed feeling, like you might pass out",or feeling restless or excited (especially in children).,8
+little or no urination,or feeling restless or excited (especially in children).,13
+"dry mouth, nose, or throat",fever,14
+"dry mouth, nose, or throat",or sleep problems ( insomnia ).,33
+fever,or sleep problems ( insomnia ).,14
+fever,"tremor, seizure (convulsions)",12
+or sleep problems ( insomnia ).,"tremor, seizure (convulsions)",15
+little or no urinating,or sleep problems ( insomnia ).,19
+constipation,painful or difficult urination,16
+difficulty breathing,or feeling restless or excited (especially in children).,24
+or feeling restless or excited (especially in children).,painful or difficult urination,7
+constipation,little or no urinating,9
+difficulty breathing,"easy bruising or bleeding, unusual weakness",30
+difficulty breathing,"tremor, seizure (convulsions)",29
+"easy bruising or bleeding, unusual weakness",little or no urinating,34
+little or no urinating,"tremor, seizure (convulsions)",32
+little or no urinating,or feeling restless or excited (especially in children).,22
+blurred vision,or sleep problems ( insomnia ).,11
+constipation,or sleep problems ( insomnia ).,6
+"easy bruising or bleeding, unusual weakness",or sleep problems ( insomnia ).,6
+blurred vision,painful or difficult urination,10
+fever,little or no urinating,6
+blurred vision,little or no urinating,8
+dizziness,shortness of breath,2
+dizziness,sleep problems ( insomnia ),4
+shortness of breath,sleep problems ( insomnia ),2
+blurred vision,fever,4
+blurred vision,shortness of breath,4
+"dry mouth, nose, or throat",shortness of breath,4
+"easy bruising or bleeding, unusual weakness",fever,4
+"easy bruising or bleeding, unusual weakness",shortness of breath,4
+fever,shortness of breath,4
+little or no urinating,shortness of breath,4
+or sleep problems ( insomnia ).,shortness of breath,4
+shortness of breath,"tremor, seizure (convulsions)",4
+"a light-headed feeling, like you might pass out","dry mouth, nose, or throat",13
+a seizure (convulsions),"dry mouth, nose, or throat",7
+a seizure (convulsions),or feeling restless or excited (especially in children).,7
+a seizure (convulsions),pounding heartbeats or fluttering in your chest,7
+"dry mouth, nose, or throat",little or no urination,11
+"dry mouth, nose, or throat",pounding heartbeats or fluttering in your chest,9
+little or no urination,pounding heartbeats or fluttering in your chest,10
+or feeling restless or excited (especially in children).,pounding heartbeats or fluttering in your chest,9
+constipation,little or no urination,6
+"dry mouth, nose, or throat",jaundice (yellowing of the skin or eyes),1
+constipation,dizziness,7
+dizziness,"dry mouth, nose, or throat",2
+"dry mouth, nose, or throat",sleep problems ( insomnia ),3
+or feeling restless or excited (especially in children).,sleep problems ( insomnia ),3
+pounding heartbeats or fluttering in your chest,sleep problems ( insomnia ),4
+back pain,pain or burning when you urinate,3
+little or no urinating,or headache .,3
+back pain,"headache , dizziness",4
+diarrhea,dizziness,3
+diarrhea,pain or burning when you urinate,2
+dizziness,pain or burning when you urinate,2
+diarrhea,"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",1
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",pain or burning when you urinate,1
+back pain,painful or difficult urination,2
+"nausea, vomiting",shortness of breath,7
+"a light-headed feeling, like you might pass out",nausea,6
+a seizure,diarrhea,10
+diarrhea,nausea,1
+"headache , dizziness",rash,3
+a seizure (convulsions),"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",1
+a seizure (convulsions),painful or difficult urination,2
+difficulty breathing,pounding heartbeats or fluttering in your chest,10
+blurred vision,seizure (convulsions),5
+pounding heartbeats or fluttering in your chest,seizure (convulsions),2
+a seizure,constipation,10
+constipation,headache,6
+constipation,dry mouth,3
+constipation,pounding heartbeats or fluttering in your chest,2
+headache,pounding heartbeats or fluttering in your chest,8
+"nausea, vomiting",pounding heartbeats or fluttering in your chest,2
+difficulty breathing,jaundice (yellowing of the skin or eyes),19
+constipation,seizure (convulsions),2
+fever,seizure (convulsions),1
+itching,or thickening or hollowing of the skin where you injected the medicine.,3
+itching,weight gain,3
+or thickening or hollowing of the skin where you injected the medicine.,weight gain,14
+or thickening or hollowing of the skin where you injected the medicine.,shortness of breath,6
+little or no urination,pain or burning when you urinate,4
+headache,pain or burning when you urinate,10
+"nausea, vomiting",or headache .,1
+back pain,diarrhea,1
+back pain,dizziness,6
+"dry mouth, nose, or throat",headache,2
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights","redness, warmth, swelling, oozing, or severe irritation of any treated skin",27
+difficult breathing,"redness, warmth, swelling, oozing, or severe irritation of any treated skin",52
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor","redness, warmth, swelling, oozing, or severe irritation of any treated skin",46
+hives,"redness, warmth, swelling, oozing, or severe irritation of any treated skin",52
+headache,"redness, warmth, swelling, oozing, or severe irritation of any treated skin",3
+rash,"redness, warmth, swelling, oozing, or severe irritation of any treated skin",1
+seizure (convulsions),shortness of breath,2
+"headache , dizziness",shortness of breath,2
+or headache .,seizure (convulsions),3
+diarrhea,seizure (convulsions),2
+a seizure (convulsions),diarrhea,7
+diarrhea,headache,10
+"nausea, vomiting",seizure (convulsions),3
+a seizure (convulsions),or headache .,4
+pain or burning when you urinate,rash,1
+dry mouth,jaundice (yellowing of the skin or eyes),4
+dry mouth,seizure (convulsions),4
+"dry mouth, nose, or throat",nausea,3
+little or no urinating,sleep problems ( insomnia ),3
+little or no urination,"tremor, seizure (convulsions)",1
+fever,headache,11
+fever,rash,2
+jaundice (yellowing of the skin or eyes),pounding heartbeats or fluttering in your chest,1
+nausea,pounding heartbeats or fluttering in your chest,2
+blurred vision,"blurred vision, tunnel vision, eye pain , or seeing halos around lights",3
+a seizure,little or no urinating,2
+dizziness,little or no urinating,2
+dizziness,or headache .,5
+jaundice (yellowing of the skin or eyes),little or no urinating,8
+jaundice (yellowing of the skin or eyes),or headache .,2
+back pain,little or no urination,3
+dizziness,pounding heartbeats or fluttering in your chest,1
+or headache .,shortness of breath,1
+"headache , dizziness",pounding heartbeats or fluttering in your chest,3
+jaundice (yellowing of the skin or eyes),pain or burning when you urinate,7
+blurred vision,nausea,2
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",jaundice (yellowing of the skin or eyes),4
+"a light-headed feeling, like you might pass out",back pain,4
+"a light-headed feeling, like you might pass out",rash,3
+"a light-headed feeling, like you might pass out",pain or burning when you urinate,9
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",pain or burning when you urinate,2
+"headache , dizziness",jaundice (yellowing of the skin or eyes),2
+back pain,pounding heartbeats or fluttering in your chest,2
+back pain,little or no urinating,2
+pounding heartbeats or fluttering in your chest,shortness of breath,2
+diarrhea,little or no urinating,1
+constipation,"headache , dizziness",3
+diarrhea,shortness of breath,4
+or sleep problems ( insomnia ).,rash,2
+back pain,rash,7
+constipation,pain or burning when you urinate,3
+constipation,or headache .,12
+blurred vision,weight gain,2
+dry mouth,weight gain,3
+little or no urination,weight gain,2
+dry mouth,pain or burning when you urinate,3
+blurred vision,diarrhea,1
+blurred vision,headache,2
+diarrhea,sleep problems ( insomnia ),1
+dry mouth,"headache , dizziness",2
+dry mouth,little or no urinating,1
+little or no urinating,pain or burning when you urinate,1
+dry mouth,rash,2
+a seizure (convulsions),constipation,1
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",sleep problems ( insomnia ),2
+"difficult breathing, feeling light-headed",pain or burning when you urinate,2
+"difficult breathing, feeling light-headed",headache,1
+constipation,"nausea, vomiting",2
+fever,itching,3
+fever,"red, swollen, blistered, or peeling skin with or without fever",3
+fever,tightness in the chest or throat,3
+fever,"trouble breathing, swallowing, or talking",3
+fever,unusual hoarseness,3
+fever,wheezing,3
+constipation,itching,1
+difficulty breathing,itching,1
+headache,itching,1
+itching,"nausea, vomiting",1
+itching,or sleep problems ( insomnia ).,1
+"a light-headed feeling, like you might pass out",itching,2
+difficult breathing,itching,4
+"headache , dizziness",itching,2
+fever,red or irritated eyes,1
+a seizure,fever,5
+diarrhea,fever,3
+"easy bruising or bleeding, unusual weakness",headache,1
+a seizure,little or no urination,5
+diarrhea,jaundice (yellowing of the skin or eyes),1
+headache,little or no urinating,2
+itching,pain or burning when you urinate,1
+back pain,fever,1
+back pain,nausea,1
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",rash,2
+"blurred vision, tunnel vision, eye pain , or seeing halos around lights",or headache .,4
+or headache .,"redness, warmth, swelling, oozing, or severe irritation of any treated skin",4
+"high blood sugar--increased thirst, increased urination, dry mouth, fruity breath odor",or headache .,3
+a seizure,weight gain,1
+constipation,diarrhea,1
+diarrhea,dry mouth,1
+diarrhea,pounding heartbeats or fluttering in your chest,1
+itching,pounding heartbeats or fluttering in your chest,1
